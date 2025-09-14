@@ -62,3 +62,29 @@ managed_services = klipper
 info_tags = 
 	desc=Cartographer Probe
 
+[update_manager octoapp]
+type = git_repo
+channel = beta
+primary_branch = release
+path = /home/connelly/octoapp
+origin = https://github.com/crysxd/OctoApp-Plugin.git
+env = /home/connelly/octoapp-env/bin/python
+requirements = requirements.txt
+install_script = install.sh
+managed_services = 
+	octoapp
+
+[announcements]
+subscriptions = 
+	octoapp.
+
+[update_manager afc-software]
+type = git_repo
+path = ~/AFC-Klipper-Add-On
+origin = https://github.com/ArmoredTurtle/AFC-Klipper-Add-On.git
+managed_services = klipper
+primary_branch = main
+is_system_service = False
+info_tags = 
+	desc=AFC Klipper Add On
+
